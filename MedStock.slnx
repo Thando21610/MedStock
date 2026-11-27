@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MedStock.Api/MedStock.Api.csproj" />
+    <Project Path="src/MedStock.Application/MedStock.Application.csproj" />
+    <Project Path="src/MedStock.Domain/MedStock.Domain.csproj" />
+    <Project Path="src/MedStock.Infrastructure/MedStock.Infrastructure.csproj" />
+    <Project Path="src/MedStock.Web/MedStock.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MedStock.Api.Tests/MedStock.Api.Tests.csproj" />
+    <Project Path="tests/MedStock.Application.Tests/MedStock.Application.Tests.csproj" />
+    <Project Path="tests/MedStock.Domain.Tests/MedStock.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
